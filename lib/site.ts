@@ -46,7 +46,6 @@ export const artworks: Artwork[] = [
  { id: 'img-2802', title: 'Winter Barn', region: 'Maine', medium: 'Oil on canvas', image: '/images/IMG_2802.jpeg', alt: 'Winter Barn — original landscape painting by Hezekiah Baker Jr.' },
  { id: 'img-2804', title: 'Autumn Lake', region: 'Maine', medium: 'Oil on canvas', image: '/images/IMG_2804.jpeg', alt: 'Autumn Lake — original landscape painting by Hezekiah Baker Jr.' },
  { id: 'img-2806', title: 'Blue Hour Coast', region: 'Maine', medium: 'Oil on canvas', image: '/images/IMG_2806.jpeg', alt: 'Blue Hour Coast — original landscape painting by Hezekiah Baker Jr.' },
- { id: 'img-2808', title: 'Old Barn in Winter', region: 'Maine', medium: 'Oil on canvas', image: '/images/IMG_2808.jpeg', alt: 'Old Barn in Winter — original landscape painting by Hezekiah Baker Jr.' },
  { id: 'img-2810', title: 'Golden Florida Coast', region: 'Florida', medium: 'Oil on canvas', image: '/images/IMG_2810.jpeg', alt: 'Golden Florida Coast — original landscape painting by Hezekiah Baker Jr.' },
  { id: 'img-2812', title: 'Florida Marshland', region: 'Florida', medium: 'Oil on canvas', image: '/images/IMG_2812.jpeg', alt: 'Florida Marshland — original landscape painting by Hezekiah Baker Jr.' },
  { id: 'img-2814', title: 'Fiery River Sunset', region: 'Florida', medium: 'Oil on canvas', image: '/images/IMG_2814.jpeg', alt: 'Fiery River Sunset — original landscape painting by Hezekiah Baker Jr.' },
