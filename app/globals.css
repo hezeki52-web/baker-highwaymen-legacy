@@ -67,3 +67,9 @@
 .artwork-story h3{font:600 11px 'DM Sans',sans-serif;text-transform:uppercase;letter-spacing:.14em;color:var(--rust);margin:0 0 11px}
 .lightbox-details .artwork-story p{font:400 15px/1.75 'DM Sans',sans-serif;color:var(--ink);margin:0;max-width:55ch}
 @media(max-width:560px){.artwork-story{margin-top:20px;padding-top:17px}.lightbox-details .artwork-story p{font-size:14px;line-height:1.7}}
+
+/* Make verified physical dimensions visible without opening a painting. */
+.gallery-art-dimensions{font:400 13px/1.4 'DM Sans',sans-serif;color:var(--muted);font-variant-numeric:tabular-nums}
+.gallery-art-price-request{font:500 13px/1.4 'DM Sans',sans-serif;color:var(--green)}
+.lightbox-details p.lightbox-dimensions{font-size:14px;color:var(--ink);font-variant-numeric:tabular-nums}
+.lightbox-details p.lightbox-price-request{font:500 16px/1.4 'DM Sans',sans-serif;color:var(--green);margin:13px 0 18px}
