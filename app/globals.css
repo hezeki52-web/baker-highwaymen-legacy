@@ -48,3 +48,12 @@
 .interactive-art-card:focus-visible,.filter-chip:focus-visible,.gallery-reset:focus-visible,.lightbox-close:focus-visible{outline:2px solid var(--rust);outline-offset:4px}
 @media(max-width:800px){.interactive-art-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-toolbar{align-items:stretch;flex-direction:column}.gallery-search{width:100%}.art-lightbox-panel{grid-template-columns:1fr}.lightbox-image{min-height:250px}.lightbox-image img{max-height:55vh}.lightbox-details{padding:30px 25px}}
 @media(max-width:560px){.interactive-art-grid{grid-template-columns:1fr 1fr;gap:14px}.interactive-art-meta strong{font-size:18px}.filter-chip{padding:9px 13px}.gallery-empty-state{padding:42px 20px}.art-lightbox{padding:0}.art-lightbox-panel{max-height:100vh;height:100%;width:100%}.lightbox-image{min-height:38vh}.lightbox-image img{max-height:48vh}.lightbox-details{padding:25px 22px}}
+
+
+/* Legacy page artist portrait */
+.legacy-artist-profile{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:30px;align-items:center;margin:0 0 58px;padding:0 0 42px;border-bottom:1px solid var(--line)}
+.legacy-artist-profile img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 35%;background:var(--cream)}
+.legacy-artist-profile .eyebrow{margin:0 0 12px}
+.legacy-artist-profile h2{margin:0 0 12px!important}
+.legacy-artist-profile p:not(.eyebrow){font-size:13px;line-height:1.85;color:var(--muted)}
+@media(max-width:680px){.legacy-artist-profile{grid-template-columns:1fr;gap:22px}.legacy-artist-profile img{max-width:340px}}
