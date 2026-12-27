@@ -4,7 +4,7 @@ export const site = {
  url: 'https://www.thebakerhighwaymenlegacy.com',
  tagline: 'Two generations. One artistic legacy.',
  press: 'https://www.bangordailynews.com/2023/07/18/bangor-metro/broad-strokes/',
- email: '',
+ email: 'hezeki52@gmail.com',
  socials: { instagram: '', facebook: '', pinterest: '', youtube: '', tiktok: '' },
 };
 export const nav = [
