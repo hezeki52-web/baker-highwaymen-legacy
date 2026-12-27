@@ -49,12 +49,6 @@ const privateCollection = [
 
 const juniorPhotos = [
   {
-    image: '/images/legacy/hezekiah-baker-jr-at-easel.webp',
-    alt: 'Hezekiah Baker Jr. smiling beside his easel and a landscape painting in his studio',
-    caption: 'Painting in the studio',
-    width: 1500, height: 1500,
-  },
-  {
     image: '/images/legacy/hezekiah-baker-jr-service-winter.webp',
     alt: 'An archival photograph from Hezekiah Baker Jr.’s military service in a snowy setting',
     caption: 'From the years of military service',
@@ -139,7 +133,10 @@ export default function Legacy() {
             <h2 id="legacy-junior">Hezekiah Baker Jr.: <em>A Second-Generation Legacy Defined by Devotion</em></h2>
             <div className="legacy-biography-portrait">
               <figure className="legacy-archive-figure">
-                <img src="/images/headshot.webp" alt="Portrait of Hezekiah Baker Jr." loading="lazy" decoding="async"/>
+                <a className="legacy-archive-image legacy-portrait-link" href="/images/legacy/hezekiah-baker-jr-at-easel.webp" target="_blank" rel="noreferrer" aria-label="View photograph: Painting in the studio">
+                  <img src="/images/legacy/hezekiah-baker-jr-at-easel.webp" alt="Hezekiah Baker Jr. smiling beside his easel and a landscape painting in his studio" width={1500} height={1500} loading="lazy" decoding="async"/>
+                </a>
+                <figcaption>Painting in the studio</figcaption>
               </figure>
               <div className="legacy-biography-copy">
                 {juniorBiography.slice(0, 2).map(paragraph => <p key={paragraph}>{paragraph}</p>)}
