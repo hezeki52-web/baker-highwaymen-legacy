@@ -3,7 +3,6 @@ export const site = {
  artist: 'Hezekiah Baker Jr.',
  url: 'https://www.thebakerhighwaymenlegacy.com',
  tagline: 'Two generations. One artistic legacy.',
- press: 'https://www.bangordailynews.com/2023/07/18/bangor-metro/broad-strokes/',
  email: 'hezeki52@gmail.com',
  phone: '207-951-2404',
  phoneHref: '+12079512404',

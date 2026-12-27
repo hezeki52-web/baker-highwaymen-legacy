@@ -45,10 +45,10 @@ export default function Contact() {
     <Link className="button button-dark" href="/gallery">Explore the gallery ↗</Link>
    </div>
    <div>
-    <p className="eyebrow">PRESS & STORY</p>
+    <p className="eyebrow">FAMILY LEGACY</p>
     <h2>Discover the family story.</h2>
-    <p>Learn more about the artist's journey and connection to the family legacy in the Bangor Daily News feature.</p>
-    <a className="under-link" href={site.press} target="_blank" rel="noreferrer">Read the article ↗</a>
+    <p>Explore the complete biographies, family photographs, original paintings and history of the Baker Highwaymen Legacy.</p>
+    <Link className="under-link" href="/legacy">Explore the legacy ↗</Link>
    </div>
   </section>
  </>;

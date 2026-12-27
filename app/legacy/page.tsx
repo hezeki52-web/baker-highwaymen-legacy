@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { site } from '@/lib/site';
 import { seniorBiography, juniorBiography, foxBangorFeature } from '@/lib/legacyBiography';
 import Link from 'next/link';
 
@@ -191,7 +190,6 @@ export default function Legacy() {
             <li><a href="https://www.floridahighwaymenpaintings.com/highwaymen/hezekiah-baker/" target="_blank" rel="noreferrer">Hezekiah Baker — Florida Highwaymen Paintings</a></li>
             <li><a href="https://highwaymen.com/" target="_blank" rel="noreferrer">Florida Highwaymen — artist movement overview</a></li>
             <li><a href="https://www.thewalkercollection.org/" target="_blank" rel="noreferrer">The Walker Collection of Florida Self-Taught Art</a></li>
-            <li><a href={site.press} target="_blank" rel="noreferrer">Bangor Daily News — artist feature</a></li>
             <li><a href={foxBangorFeature} target="_blank" rel="noreferrer">FOX Bangor — Hampden Artist Preserves History</a></li>
           </ul>
         </article>
