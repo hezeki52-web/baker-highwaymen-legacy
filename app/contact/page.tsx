@@ -24,6 +24,8 @@ export default function Contact() {
     <div className="artist-contact-detail">
      <span>Email</span>
      <a href={`mailto:${site.email}`}>{site.email}</a>
+     <span className="contact-phone-label">Studio phone</span>
+     <a href={`tel:${site.phoneHref}`}>{site.phone}</a>
     </div>
     <p>For artwork availability, pricing, shipping, exhibitions, media inquiries, or questions about the family legacy, please get in touch directly.</p>
     <Link className="under-link" href="/gallery">Browse the original paintings ↗</Link>
