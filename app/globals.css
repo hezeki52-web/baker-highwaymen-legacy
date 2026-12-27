@@ -129,3 +129,33 @@
 .footer-links .contact-footer-email{overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:850px){.artist-contact-layout{grid-template-columns:1fr;gap:38px}}
 @media(max-width:600px){.inquiry-fields,.contact-more{grid-template-columns:1fr}.artist-contact-card{padding:24px 18px}.inquiry-submit{width:100%}.inquiry-draft{padding:14px}}
+
+/* The full Baker family biographies and archival recognition. */
+.legacy-page-layout{grid-template-columns:minmax(125px,.26fr) minmax(0,1fr);gap:clamp(32px,6vw,90px)}
+.legacy-page-layout .prose{max-width:920px;min-width:0}
+.legacy-page-aside{align-self:start;position:sticky;top:120px}
+.legacy-page-aside .side-label{margin:0 0 20px}
+.legacy-page-aside nav{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.legacy-page-aside nav a{font-size:12px;line-height:1.5;color:var(--muted)}
+.legacy-page-aside nav a:hover,.legacy-page-aside nav a:focus-visible{color:var(--rust);text-decoration:underline;text-underline-offset:4px}
+.legacy-page-layout [id^="legacy-"]{scroll-margin-top:125px}
+.legacy-biography-copy p{font-size:16px;line-height:1.9;color:var(--ink);margin:0 0 17px}
+.legacy-biography-section{padding:42px 0;border-bottom:1px solid var(--line)}
+.prose .legacy-biography-section>.eyebrow{margin:0 0 13px;font-size:10px;color:var(--rust);letter-spacing:.18em}
+.prose .legacy-biography-section>h2{font:500 clamp(30px,4vw,48px)/1.16 'Playfair Display',serif;letter-spacing:-.026em;margin:0 0 24px}
+.legacy-biography-section h2 em{color:var(--rust);font-weight:500}
+.legacy-biography-portrait{display:grid;grid-template-columns:minmax(150px,.68fr) minmax(0,1.32fr);gap:clamp(18px,3vw,30px);align-items:start}
+.legacy-biography-portrait figure{margin:0 0 18px}
+.legacy-biography-portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 35%;background:var(--cream)}
+.legacy-junior-photos .legacy-archive-image{height:clamp(200px,24vw,320px)}
+.legacy-biography-links{display:flex;gap:10px 24px;flex-wrap:wrap}
+.legacy-biography-links .under-link{margin-top:4px}
+.legacy-recognition-grid .legacy-archive-image{aspect-ratio:5/4}
+.legacy-broadcast-card{display:grid;grid-template-columns:minmax(110px,.45fr) minmax(0,1fr);gap:clamp(18px,3vw,34px);align-items:center;padding:clamp(16px,3vw,28px);background:var(--cream);border:1px solid var(--line);margin:30px 0 2px}
+.prose .legacy-broadcast-card .legacy-archive-image{padding:6px;background:var(--paper)}
+.legacy-broadcast-card .legacy-archive-image img{max-height:280px}
+.prose .legacy-broadcast-card .eyebrow{font-size:10px;color:var(--rust);margin:0 0 12px}
+.legacy-broadcast-card h3{font:500 clamp(24px,3vw,34px)/1.18 'Playfair Display',serif;margin:0 0 10px}
+.prose .legacy-broadcast-card p:not(.eyebrow){margin:0;font-size:14px;line-height:1.7}
+@media(max-width:800px){.legacy-page-layout{grid-template-columns:1fr;gap:32px}.legacy-page-aside{position:static}.legacy-page-aside nav{flex-direction:row;flex-wrap:wrap;gap:10px 19px}.legacy-junior-photos{grid-template-columns:repeat(3,minmax(0,1fr))}.legacy-page-layout [id^="legacy-"]{scroll-margin-top:150px}}
+@media(max-width:550px){.legacy-biography-portrait,.legacy-broadcast-card{grid-template-columns:1fr}.legacy-biography-portrait figure{max-width:300px;margin-bottom:0}.legacy-junior-photos{grid-template-columns:1fr}.legacy-junior-photos .legacy-archive-image{height:320px}.legacy-recognition-grid .legacy-archive-image{aspect-ratio:auto;min-height:200px}.legacy-broadcast-card .legacy-archive-image{max-width:220px}.legacy-biography-section{padding:32px 0}.legacy-biography-copy p{font-size:15px}}
