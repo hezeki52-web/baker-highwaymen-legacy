@@ -7,14 +7,16 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "build": "npm run test:inventory && next build",
+    "start": "next start",
+    "test:inventory": "node --experimental-strip-types --test tests/orderState.test.mjs"
   },
   "dependencies": {
     "next": "16.5.3",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "stripe": "23.4.0"
+    "stripe": "23.4.0",
+    "@vercel/blob": "2.6.1"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
