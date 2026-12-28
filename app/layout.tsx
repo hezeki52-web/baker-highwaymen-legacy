@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
+import Link from 'next/link';
 import './globals.css';
 import Header from '@/components/Header';
 import { CartProvider } from '@/components/CartProvider';
@@ -30,6 +31,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     </Script>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     <CartProvider>
+     <aside aria-label="Gallery launch announcement" style={{ background: 'var(--green)', color: 'var(--paper)', padding: '11px 5vw', textAlign: 'center', fontSize: '13px', lineHeight: 1.6, borderBottom: '1px solid var(--gold)' }}>
+      <strong>Our website is still under construction.</strong>{' '}
+      <Link href="/gallery" style={{ color: 'var(--gold)', fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: '3px' }}>Preview the paintings</Link>{' '}
+      while we prepare our online store. Online purchases are expected to open around <strong>January 5, 2027.</strong>
+     </aside>
      <Header />
      <main>{children}</main>
      <Footer />
